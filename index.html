@@ -3,51 +3,64 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mirah - Beautifully Made Jewellery</title>
-    <meta name="description" content="Your jewellery idea, competing makers. Receive bids from verified manufacturers.">
+    <title>Ashapuri Jewellers - Find Your Perfect Piece</title>
+    <meta name="description" content="Discover timeless elegance with Ashapuri Jewellers.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <!-- Navbar -->
-    <nav class="navbar">
+<nav class="navbar">
         <div class="container navbar-container">
-            <a href="index.html" class="navbar-brand">Mirah</a>
+            <a href="index.html" class="navbar-brand">
+                <img src="assets/logo.png" alt="Ashapuri Jewellers" class="nav-logo" onerror="this.onerror=null; this.src=''; this.alt='Ashapuri Jewellers'; this.style.fontSize='1.5rem'; this.style.fontFamily='var(--font-serif)';">
+            </a>
             <div class="navbar-links">
-                <a href="index.html" class="nav-link">Home</a>
-                <a href="about.html" class="nav-link">About</a>
-                <a href="blogs.html" class="nav-link">Blogs</a>
-                <a href="contact.html" class="nav-link">Contact</a>
+                <a href="#" class="nav-link">Home</a>
+                
+                <div class="nav-item-dropdown">
+                    <a href="#categories" class="nav-link dropdown-trigger">
+                        Collection 
+                        <svg class="chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                    </a>
+                    <div class="dropdown-menu">
+                        <a href="#categories">Bridal Masterpieces</a>
+                        <a href="#categories">Diamond Solitaires</a>
+                        <a href="#categories">Heritage Gold</a>
+                        <a href="#categories">Everyday Elegance</a>
+                        <a href="#categories">Mangalsutras</a>
+                    </div>
+                </div>
+                
+                <a href="#bestsellers" class="nav-link">Bestsellers</a>
+                <a href="#occasions" class="nav-link">Occasions</a>
+                <a href="#contact" class="nav-link">Contact</a>
             </div>
-            <div class="navbar-action" style="display: flex; align-items: center;">
-                <a href="#" class="btn btn-primary" style="padding: 10px 20px; font-size: 14px;">Start Project</a>
-                <button class="mobile-menu-toggle" aria-label="Toggle menu" style="display:none; background:transparent; border:none; color:var(--text-light); cursor:pointer; padding:8px; margin-left:16px;">
-                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                        <line x1="3" y1="12" x2="21" y2="12"></line>
-                        <line x1="3" y1="6" x2="21" y2="6"></line>
-                        <line x1="3" y1="18" x2="21" y2="18"></line>
-                    </svg>
+            
+            <div class="navbar-action">
+                <button class="mobile-menu-toggle" aria-label="Toggle menu">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
                 </button>
             </div>
         </div>
     </nav>
-    <!-- Hero Section -->
+
     <section class="hero-section">
-        <div class="container hero-content">
-            <h1 class="hero-title">Your idea deserves to be<br><i>beautifully made.</i></h1>
-            <p class="hero-subtitle">List your first project for free. No obligation until you've chosen a bid<br>that's right for you.</p>
-            <div class="button-group justify-center mt-32">
-                <a href="#" class="btn btn-primary">Start Your Project</a>
-                <a href="#" class="btn btn-outline-light">Learn How It Works</a>
+        <div class="container hero-layout">
+            <div class="hero-text-content reveal-up">
+                <h1 class="hero-title">Find Your<br><i>Perfect</i> Piece</h1>
+                <p class="hero-subtitle">Discover Timeless Elegance. Elevate Your Style with Our Exquisite Jewelry Collection.</p>
+                <a href="#bestsellers" class="btn btn-dark mt-32">SHOP NOW <span>&rarr;</span></a>
+            </div>
+            <div class="hero-visual-content reveal-fade" style="transition-delay: 0.3s;">
+                <img src="assets/landingpage.png" alt="Ashapuri Jewelry" class="hero-main-jewel" onerror="this.style.display='none'">
             </div>
         </div>
     </section>
 
-    <!-- Gallery Section -->
-    <section class="gallery-section">
+    <section class="gallery-section reveal-up">
         <div class="gallery-grid">
             <div class="gallery-item large">
                 <img src="assets/diamond_ring_1775978091479.png" alt="Diamond Ring" class="gallery-img">
@@ -80,190 +93,307 @@
         </div>
     </section>
 
-    <!-- Split Section -->
-    <section class="split-section">
-        <div class="container split-container">
-            <div class="split-left">
-                <div class="label-badge">
-                    <span class="dot"></span> DESIGN. BID. WEAR.
-                </div>
-                <h2 class="section-title text-dark">Your jewellery<br>idea,<br><i>competing makers.</i></h2>
-                <p class="section-desc">Submit your vision, receive bids from verified manufacturers, and choose the perfect combination of price, craftsmanship, and timeline — all in one place.</p>
-                <div class="button-group mt-32">
-                    <a href="#" class="btn btn-dark">Start Your Project</a>
-                    <a href="#" class="btn btn-outline-dark">See How It Works</a>
-                </div>
-            </div>
-            <div class="split-right">
-                <div class="mockup-wrapper">
-                    <!-- App Mockup UI -->
-                    <div class="app-mockup">
-                        <div class="mockup-header">
-                            <span class="mockup-title">MY PROJECTS</span>
-                            <span class="badge-success">Bidding Open</span>
-                        </div>
-                        <div class="mockup-image-placeholder">
-                            <!-- SVG wireframe of a ring -->
-                            <svg width="140" height="140" viewBox="0 0 140 140" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                <circle cx="70" cy="50" r="18" stroke="#93A3BC" stroke-width="1"/>
-                                <circle cx="48" cy="65" r="8" stroke="#93A3BC" stroke-width="1"/>
-                                <circle cx="92" cy="65" r="8" stroke="#93A3BC" stroke-width="1"/>
-                                <path d="M30 100C30 100 45 70 70 70C95 70 110 100 110 100" stroke="#93A3BC" stroke-width="1"/>
-                                <line x1="30" y1="100" x2="110" y2="100" stroke="#93A3BC" stroke-width="1"/>
-                                <circle cx="70" cy="50" r="3" fill="#93A3BC"/>
-                                <line x1="70" y1="32" x2="70" y2="68" stroke="#93A3BC" stroke-width="0.5"/>
-                                <line x1="52" y1="50" x2="88" y2="50" stroke="#93A3BC" stroke-width="0.5"/>
-                                <line x1="58" y1="38" x2="82" y2="62" stroke="#93A3BC" stroke-width="0.5"/>
-                                <line x1="58" y1="62" x2="82" y2="38" stroke="#93A3BC" stroke-width="0.5"/>
-                            </svg>
-                        </div>
-                        <div class="mockup-info">
-                            <h3 class="mockup-item-title">Engagement Ring</h3>
-                            <div class="mockup-price">
-                                <span class="from-text">From</span>
-                                <span class="price-value">AED 8,800</span>
-                            </div>
-                        </div>
-                        <div class="mockup-bids-label">3 BIDS RECEIVED</div>
-                        <div class="bid-list">
-                            <div class="bid-card selected">
-                                <div class="bid-details">
-                                    <span class="bid-maker">Goldsmith Atelier</span>
-                                    <span class="bid-meta">12 days · 18k Gold</span>
-                                </div>
-                                <div class="bid-action">
-                                    <span class="bid-price">AED 8,800</span>
-                                    <div class="radio-btn active"><div class="radio-inner"></div></div>
-                                </div>
-                            </div>
-                            <div class="bid-card">
-                                <div class="bid-details">
-                                    <span class="bid-maker">Emirati Gold Crafters</span>
-                                    <span class="bid-meta">18 days · 22k Gold</span>
-                                </div>
-                                <div class="bid-action">
-                                    <span class="bid-price">AED 10,400</span>
-                                    <div class="radio-btn"></div>
-                                </div>
-                            </div>
-                            <div class="bid-card fading-out">
-                                <div class="bid-details">
-                                    <span class="bid-maker">Deira Fine Jewels</span>
-                                    <span class="bid-meta">10 days · 18k Gold</span>
-                                </div>
-                                <div class="bid-action">
-                                    <span class="bid-price opaque-0">AED 7,500</span>
-                                </div>
-                            </div>
-                        </div>
+<section id="categories" class="category-section seamless-section">
+        <div class="container text-center">
+            <h2 class="section-title reveal-up">Find Your Perfect Match</h2>
+            <p class="section-desc reveal-up" style="transition-delay: 0.1s;">Shop by Categories</p>
+            
+            <div class="category-grid">
+                <a href="#" class="category-card reveal-up" style="transition-delay: 0.1s;">
+                    <div class="card-inner">
+                        <img src="assets/earrings.png" alt="Earrings">
                     </div>
-                    
-                    <!-- Floating popover detail -->
-                    <div class="floating-popover">
-                        <div class="popover-label">BIDS RECEIVED</div>
-                        <div class="popover-value">3</div>
-                        <div class="popover-sub">From verified makers</div>
+                    <h4>EARRINGS</h4>
+                </a>
+                
+                <a href="#" class="category-card reveal-up" style="transition-delay: 0.2s;">
+                    <div class="card-inner">
+                        <img src="assets/rings.png" alt="Finger Rings">
                     </div>
-                </div>
+                    <h4>FINGER RINGS</h4>
+                </a>
+                
+                <a href="#" class="category-card reveal-up" style="transition-delay: 0.3s;">
+                    <div class="card-inner">
+                        <img src="assets/pendent.png" alt="Pendants">
+                    </div>
+                    <h4>PENDANTS</h4>
+                </a>
+                
+                <a href="#" class="category-card reveal-up" style="transition-delay: 0.4s;">
+                    <div class="card-inner">
+                        <img src="assets/mangalsutra.png" alt="Mangalsutra">
+                    </div>
+                    <h4>MANGALSUTRA</h4>
+                </a>
             </div>
         </div>
     </section>
 
-    <!-- Process Section -->
-    <section class="process-section">
-        <div class="container process-container">
-            <div class="process-header">
-                <div class="process-title-area">
-                    <div class="nav-label">— THE PROCESS</div>
-                    <h2 class="process-title">How <i>Mirah</i><br>works for you</h2>
+    <section id="bestsellers" class="bestsellers-section seamless-section">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <div>
+                    <h2 class="section-title">Bestseller Products</h2>
+                    <p class="section-desc" style="margin-bottom: 0;">Discover our bestselling products, each a testament to quality and style.</p>
                 </div>
-                <div class="process-desc-area">
-                    <p>From idea to finished jewellery. Clear,<br>guided, and always on your terms.</p>
-                </div>
+                <a href="#" class="text-link">View All Categories &rarr;</a>
             </div>
             
-            <div class="process-grid">
-                <!-- Column 1 -->
-                <div class="process-col">
-                    <div class="step-num">01</div>
-                    <div class="step-icon">
-                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
-                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
-                            <polyline points="14 2 14 8 20 8"></polyline>
-                            <circle cx="10" cy="13" r="2"></circle>
-                            <line x1="10" y1="17" x2="16" y2="17"></line>
-                        </svg>
+            <div class="bestsellers-grid">
+                <div class="product-card reveal-up" style="transition-delay: 0.1s;">
+                    <div class="product-img-wrap">
+                        <img src="assets/ruby_earrings_1775978122774.png" alt="Ruby Drop Earrings">
+                        <div class="product-hover-action">
+                            <button class="btn btn-dark" style="width: 100%;">Add to Cart</button>
+                        </div>
                     </div>
-                    <h3 class="step-title">Submit<br>Your Idea</h3>
-                    <p class="step-desc">Upload references, describe your vision, set your budget and style preference. No obligation.</p>
+                    <div class="product-info">
+                        <h3>Ruby Teardrop Earrings</h3>
+                        <div class="product-price">
+                            <span class="price">₹ 45,000</span>
+                            <span class="rating">★ 4.9</span>
+                        </div>
+                    </div>
                 </div>
-                
-                <!-- Column 2 -->
-                <div class="process-col">
-                    <div class="step-num">02</div>
-                    <div class="step-icon">
-                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
-                            <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
-                            <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
-                            <line x1="12" y1="22.08" x2="12" y2="12"></line>
-                        </svg>
+                <div class="product-card reveal-up" style="transition-delay: 0.2s;">
+                    <div class="product-img-wrap">
+                        <img src="assets/diamond_ring_1775978091479.png" alt="Diamond Solitaire Ring">
+                        <div class="product-hover-action">
+                            <button class="btn btn-dark" style="width: 100%;">Add to Cart</button>
+                        </div>
                     </div>
-                    <h3 class="step-title">Receive Bids</h3>
-                    <p class="step-desc">Verified manufacturers compete within a fixed window. Every bid includes price, timeline, and full details.</p>
+                    <div class="product-info">
+                        <h3>Diamond Solitaire Ring</h3>
+                        <div class="product-price">
+                            <span class="price">₹ 1,25,000</span>
+                            <span class="rating">★ 4.8</span>
+                        </div>
+                    </div>
                 </div>
-                
-                <!-- Column 3 -->
-                <div class="process-col">
-                    <div class="step-num">03</div>
-                    <div class="step-icon">
-                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
-                            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
-                            <polyline points="22 4 12 14.01 9 11.01"></polyline>
-                        </svg>
+                <div class="product-card reveal-up" style="transition-delay: 0.3s;">
+                    <div class="product-img-wrap">
+                        <img src="assets/gold_necklace_1775978107350.png" alt="Heritage Gold Necklace">
+                        <div class="product-hover-action">
+                            <button class="btn btn-dark" style="width: 100%;">Add to Cart</button>
+                        </div>
                     </div>
-                    <h3 class="step-title">Choose<br>the Best</h3>
-                    <p class="step-desc">Compare offers side by side. Select what feels right — price, craftsmanship, or speed.</p>
+                    <div class="product-info">
+                        <h3>Heritage Gold Necklace</h3>
+                        <div class="product-price">
+                            <span class="price">₹ 85,500</span>
+                            <span class="rating">★ 5.0</span>
+                        </div>
+                    </div>
                 </div>
-                
-                <!-- Column 4 -->
-                <div class="process-col">
-                    <div class="step-num">04</div>
-                    <div class="step-icon">
-                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
-                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
-                            <polyline points="9 12 11 14 15 10"></polyline>
-                        </svg>
+                <div class="product-card reveal-up" style="transition-delay: 0.4s;">
+                    <div class="product-img-wrap">
+                        <img src="assets/sapphire_bracelet_1775978147327.png" alt="Sapphire Tennis Bracelet">
+                        <div class="product-hover-action">
+                            <button class="btn btn-dark" style="width: 100%;">Add to Cart</button>
+                        </div>
                     </div>
-                    <h3 class="step-title">Beautifully<br>Delivered</h3>
-                    <p class="step-desc">Production begins, Mirah oversees quality. Insured delivery to your door or collect at our office.</p>
+                    <div class="product-info">
+                        <h3>Sapphire Tennis Bracelet</h3>
+                        <div class="product-price">
+                            <span class="price">₹ 62,000</span>
+                            <span class="rating">★ 4.9</span>
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Footer -->
-    <footer class="footer">
+    <section id="occasions" class="occasions-section seamless-section">
+        <div class="container">
+            <div class="text-center mb-40 reveal-up">
+                <h2 class="section-title">A Companion for Every Occasion</h2>
+                <p class="section-desc">Jewelry crafted to turn your special moments into lasting memories.</p>
+            </div>
+            
+            <div class="occasions-layout">
+                <div class="occasion-card reveal-up" style="transition-delay: 0.1s;">
+                    <div class="occasion-img" style="background-image: url('assets/bridal.png');"></div>
+                    <div class="occasion-content">
+                        <h3>Bridal & Wedding</h3>
+                        <p>Complete your big day with regal elegance and heritage craftsmanship.</p>
+                        <a href="#" class="text-link">Explore Bridal &rarr;</a>
+                    </div>
+                </div>
+                
+                <div class="occasion-card reveal-up" style="transition-delay: 0.2s;">
+                    <div class="occasion-img" style="background-image: url('assets/everyday.png');"></div>
+                    <div class="occasion-content">
+                        <h3>Everyday Elegance</h3>
+                        <p>Minimalist and lightweight pieces perfect for your daily wear.</p>
+                        <a href="#" class="text-link">Shop Everyday &rarr;</a>
+                    </div>
+                </div>
+                
+                <div class="occasion-card reveal-up" style="transition-delay: 0.3s;">
+                    <div class="occasion-img" style="background-image: url('assets/gift.png');"></div>
+                    <div class="occasion-content">
+                        <h3>Timeless Gifts</h3>
+                        <p>Show your love with pieces they will cherish forever.</p>
+                        <a href="#" class="text-link">Find a Gift &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="reviews-section seamless-section">
+        <div class="container text-center reveal-up">
+            <h2 class="section-title">Loved by Thousands</h2>
+            <p class="section-desc" style="margin-bottom: 40px;">Hear what our beautiful brides and customers have to say.</p>
+            
+            <div class="review-carousel-wrap">
+                <div class="review-carousel">
+                    <div class="review-card">
+                        <div class="stars">★★★★★</div>
+                        <p class="review-text">"The bridal set I purchased from Ashapuri was absolutely breathtaking. The craftsmanship is unmatched, and it made me feel like royalty on my wedding day."</p>
+                        <p class="review-author">— Anjali M.</p>
+                    </div>
+                    <div class="review-card">
+                        <div class="stars">★★★★★</div>
+                        <p class="review-text">"I bought a diamond pendant for my wife's anniversary. The packaging, the authenticity certificate, and the sheer brilliance of the diamond were perfect."</p>
+                        <p class="review-author">— Rohan S.</p>
+                    </div>
+                    <div class="review-card">
+                        <div class="stars">★★★★★</div>
+                        <p class="review-text">"Their everyday elegance collection is stunning. I wear my rose gold rings to the office daily and always get compliments!"</p>
+                        <p class="review-author">— Priya K.</p>
+                    </div>
+                    <div class="review-card">
+                        <div class="stars">★★★★★</div>
+                        <p class="review-text">"Incredible customer service. They helped me customize a mangalsutra design that perfectly blended tradition with a modern aesthetic."</p>
+                        <p class="review-author">— Neha T.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="jewelry-contact-section seamless-section">
+        <div class="container">
+            <div class="premium-contact-layout">
+                <div class="contact-text-area reveal-up">
+                    <h2 class="section-title">Let's create something<br><i>beautiful</i> together.</h2>
+                    <p class="section-desc mt-32">Book a private consultation, request a custom design, or simply reach out. Our master jewelers are at your service.</p>
+                    
+                    <div class="contact-info-blocks mt-32">
+                        <div class="info-block">
+                            <span class="info-label">Visit Our Boutique</span>
+                            <p>G-14, Pujer Complex, Opposite Golden-Silver Apartment,, Subhanpura Main Road, Subhanpura, Vadodara, Gujarat 390023</p>
+                        </div>
+                        <div class="info-block">
+                            <span class="info-label">Direct Contact</span>
+                            <p>contact@ashapurijewellers.com<br>+91 12345 43210</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form-area reveal-up" style="transition-delay: 0.2s;">
+                    <form class="minimal-form">
+                        <div class="input-group">
+                            <input type="text" id="name" required placeholder=" ">
+                            <label for="name">Your Name</label>
+                        </div>
+                        <div class="input-group">
+                            <input type="email" id="email" required placeholder=" ">
+                            <label for="email">Email Address</label>
+                        </div>
+                        <div class="input-group">
+                            <select id="inquiry" required>
+                                <option value="" disabled selected>Nature of Inquiry</option>
+                                <option value="bridal">Bridal Consultation</option>
+                                <option value="custom">Custom Jewellery Design</option>
+                                <option value="repair">Repairs & Polishing</option>
+                                <option value="general">General Inquiry</option>
+                            </select>
+                        </div>
+                        <div class="input-group">
+                            <textarea id="message" rows="3" required placeholder=" "></textarea>
+                            <label for="message">Your Message</label>
+                        </div>
+                        <button type="submit" class="btn btn-dark submit-btn">Send Request &rarr;</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<footer class="footer">
         <div class="container footer-container">
-            <div class="footer-brand-col">
-                <a href="index.html" class="footer-brand">Mirah</a>
-                <p class="footer-desc">Your idea deserves to be beautifully made. Choose the perfect combination of price, craftsmanship, and timeline.</p>
-            </div>
-            <div class="footer-links-col">
-                <h4 class="footer-heading">Company</h4>
+            <div class="footer-col">
+                <h4 class="footer-heading">ASSOCIATE WITH US</h4>
+                <a href="#" class="footer-link">Careers</a>
+                <a href="#" class="footer-link">Franchisee</a>
+                <a href="#" class="footer-link">Request a return</a>
+                <a href="#" class="footer-link">FAQ's</a>
+                <a href="contact.html" class="footer-link">Contact Us</a>
+                <a href="blogs.html" class="footer-link">Blog</a>
                 <a href="about.html" class="footer-link">About</a>
-                <a href="blogs.html" class="footer-link">Blogs</a>
-                <a href="contact.html" class="footer-link">Contact</a>
+                <a href="#" class="footer-link">Our Stores</a>
+                <a href="#" class="footer-link">Core Values</a>
             </div>
-            <div class="footer-links-col">
-                <h4 class="footer-heading">Legal</h4>
+            
+            <div class="footer-col">
+                <h4 class="footer-heading">POLICY MATTERS</h4>
+                <a href="#" class="footer-link">Terms of Use</a>
                 <a href="#" class="footer-link">Privacy Policy</a>
-                <a href="#" class="footer-link">Terms of Service</a>
+                <a href="#" class="footer-link">Shipping Policy</a>
+                <a href="#" class="footer-link">International Shipping Policy</a>
+                <a href="#" class="footer-link">Returns Policy</a>
+                <a href="#" class="footer-link">Return & Exchange</a>
+                <a href="#" class="footer-link">Grievance</a>
+            </div>
+            
+            <div class="footer-col contact-col">
+                <div class="contact-line">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                    <span>+91 12345 43210</span>
+                </div>
+                <div class="contact-line">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                    <span>contact@ashapurijewellers.com</span>
+                </div>
+                <div class="address-block">
+                    G-14, Pujer Complex,, Opposite Golden-Silver Apartment,, Subhanpura Main Road,, Subhanpura, Vadodara, Gujarat 390023
+                </div>
+                
+<div class="social-icons">
+                    <a href="#" aria-label="Facebook">
+                        <svg viewBox="0 0 24 24"><path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/></svg>
+                    </a>
+                    <a href="#" aria-label="X (Twitter)">
+                        <svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+                    </a>
+                    <a href="#" aria-label="Instagram">
+                        <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+                    </a>
+                    <a href="#" aria-label="Pinterest">
+                        <svg viewBox="0 0 24 24"><path d="M12.017 0C5.396 0 .029 5.367.029 11.987c0 5.079 3.158 9.417 7.618 11.162-.105-.949-.199-2.403.041-3.439.219-.937 1.406-5.957 1.406-5.957s-.359-.72-.359-1.781c0-1.663.967-2.911 2.168-2.911 1.024 0 1.518.769 1.518 1.688 0 1.029-.653 2.567-.992 3.992-.285 1.193.6 2.165 1.775 2.165 2.128 0 3.768-2.245 3.768-5.487 0-2.861-2.063-4.869-5.008-4.869-3.41 0-5.409 2.562-5.409 5.199 0 1.033.394 2.143.889 2.741.099.12.112.225.085.345-.09.375-.293 1.199-.334 1.363-.053.225-.172.271-.401.165-1.495-.69-2.433-2.878-2.433-4.646 0-3.776 2.748-7.252 7.951-7.252 4.168 0 7.41 2.967 7.41 6.923 0 4.135-2.607 7.462-6.233 7.462-1.214 0-2.354-.629-2.758-1.379l-.749 2.848c-.269 1.045-1.004 2.352-1.498 3.146 1.123.345 2.306.535 3.55.535 6.607 0 11.985-5.365 11.985-11.987C23.97 5.367 18.625 0 12.017 0z"/></svg>
+                    </a>
+                    <a href="#" aria-label="YouTube">
+                        <svg viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.5 12 3.5 12 3.5s-7.505 0-9.377.55a3.016 3.016 0 0 0-2.122 2.136C0 8.07 0 12 0 12s0 3.93.501 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.55 9.377.55 9.377.55s7.505 0 9.377-.55a3.016 3.016 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                    </a>
+                    <img src="assets/make-in-india.png" alt="Make in India" class="make-in-india" onerror="this.style.display='none'">
+                </div>
             </div>
         </div>
         <div class="container footer-bottom">
-            <p>&copy; 2026 Mirah. All rights reserved.</p>
+            <p>&copy; 2026 Ashapuri Jewellers. All rights reserved.</p>
         </div>
     </footer>
+
+    <a href="#" class="back-to-top" id="backToTop" aria-label="Back to top">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"></polyline></svg>
+    </a>
+    <a href="#" class="whatsapp-float" aria-label="Chat on WhatsApp">
+        <svg viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+    </a>
 
     <script src="script.js"></script>
 </body>
